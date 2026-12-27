@@ -30,4 +30,4 @@ updated: YYYY-MM-DD
 - ... `^[ambiguous]`
 
 ## 关联
-- [[index|<domain> MOC]]
+- `[[index|<domain> MOC]]`

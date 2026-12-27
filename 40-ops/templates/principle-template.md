@@ -16,4 +16,4 @@ updated: YYYY-MM-DD
 - ...
 
 ## 关联 Wiki 例证
-- [[CanonicalFileName|Alias]]
+- `[[CanonicalFileName|Alias]]`
