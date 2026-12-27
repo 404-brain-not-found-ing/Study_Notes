@@ -1,0 +1,19 @@
+filters:
+  and:
+    - 'file.inFolder("10-domains")'
+    - 'type == "concept"'
+views:
+  - type: table
+    name: "待复习与未核验"
+    order:
+      - file.name
+      - domain
+      - truth
+      - corroboration
+      - mastery
+      - next_review
+    sort:
+      - property: mastery
+        direction: ASC
+      - property: next_review
+        direction: ASC

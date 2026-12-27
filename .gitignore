@@ -1,0 +1,36 @@
+# Obsidian runtime state & cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS & temp noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Block heavy binaries, office files, and secrets
+*.pdf
+*.epub
+*.mp4
+*.mp3
+*.wav
+*.zip
+*.7z
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.env
+.env.*
+*.local.json
+
+# Safety net if exchange directories are ever placed here by mistake
+_exchange/
+_local/
+from-gdocs/
+from-notebook/
+outbox/

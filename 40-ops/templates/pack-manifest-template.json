@@ -1,0 +1,11 @@
+{
+  "pack_id": "p001",
+  "domain": "ai-agents",
+  "created_at": "YYYY-MM-DD",
+  "classification": "L0-public-only",
+  "excludes_brain": true,
+  "files": [
+    "10-domains/ai-agents/wiki/glossary.md"
+  ],
+  "notes": "Explicit manifest only. Never glob 30-brain/."
+}
