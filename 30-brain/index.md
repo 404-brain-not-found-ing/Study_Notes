@@ -6,3 +6,8 @@
 - `reviews/`：周度复盘记录。
 - `questions/`：跨领域未解决盲区与 `^[ambiguous]` 清单。
 - `gotchas/`：实战踩坑与纠偏（不重复定义基础概念）。
+
+## Gotchas（`sap-auth`）
+- [[sap-auth-object-class-vs-oop-class|SAP 权限对象类与权限对象的 OOP 命名错位]] — Java 视角建权或查表时防 Object Class 与 Object 错位一格
+- [[sap-pfcg-save-generate-pfud-buffer-sync|PFCG 保存不等于生效：双表编译、PFUD 与会话缓冲断链]] — QAS 权限不生效时按 AGR / UST12 / UST04 / 重登四步定性排障
+- [[sap-authority-check-instance-atomicity-and-su24|AUTHORITY-CHECK 实例原子性与 SU24 避坑法则]] — 自研走 SU24 防僵尸权限，遇 RC=4/12 秒判跨实例与缺失对象

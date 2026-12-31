@@ -8,6 +8,7 @@
 | 领域 | 入口 | 学习目标 | 掌握度日志 | 云端活草稿 |
 | :--- | :--- | :--- | :--- | :--- |
 | `ai-agents` | [[10-domains/ai-agents/wiki/index\|ai-agents MOC]] | [[10-domains/ai-agents/MISSION\|MISSION]] | [[10-domains/ai-agents/progress\|progress]] | 见 [[40-ops/sync-log\|sync-log]] |
+| `sap-auth` | [[10-domains/sap-auth/wiki/index\|sap-auth MOC]] | [[10-domains/sap-auth/MISSION\|MISSION]] | [[10-domains/sap-auth/progress\|progress]] | 见 [[40-ops/sync-log\|sync-log]] |
 
 ## 常用入口
 
