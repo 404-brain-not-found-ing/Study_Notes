@@ -1,10 +1,10 @@
 filters:
   and:
-    - 'file.inFolder("10-domains")'
-    - 'type == "concept"'
+    - file.inFolder("10-domains")
+    - type == "concept"
 views:
   - type: table
-    name: "待复习与未核验"
+    name: 待复习与未核验
     order:
       - file.name
       - domain
